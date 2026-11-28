@@ -1,0 +1,53 @@
+header{
+    display: flex;
+    padding: 20px 100px;
+    align-items: center;
+    justify-content: space-between;
+}
+a{
+    text-decoration: none;
+    color: black;
+    gap: 10px;
+}
+
+.btn1{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px;
+}
+.hero{
+    margin-left: 100px;
+    margin-top: 40px;
+}
+
+.hero2{
+   background-color: rgb(200, 225, 253);
+   display: flex;
+   margin-top: 50px;
+   padding: 30px 100px;
+  
+   
+}
+.ol{
+    background-color: white;
+    width: 400px;
+   margin-left: 50px;
+  
+}
+.ok{
+    margin-left: 15px;
+}
+.hero3{
+    color: black;
+}
+.btn2{
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 25px;
+}
+
+
+
+
